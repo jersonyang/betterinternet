@@ -81,3 +81,6 @@ body:not(.studio-page) #home .hero h1{font-size:clamp(30px,3.8vw,52px)!important
 /* Keep the main choices and their explanation in the initial desktop viewport. */
 @media(min-width:751px){body[data-mode14=improve] #studio>.intro{padding:6px 0 6px;gap:5px}body[data-mode14=improve] #studio .bi12floors{margin:5px 0}body[data-mode14=improve] #studio #result33:has(#assessment15){padding:13px 16px!important}#analyzeBar155{padding:5px 8px}#assessment15{gap:6px}#assessment15 .scope154{padding-bottom:6px;gap:4px}#assessment15 .scope154 button[data-approach154]{min-height:33px;padding:6px 4px}#assessment15 .scope154 .budget154{min-height:22px}#assessment15 .optionList142 button{padding:7px 9px}#assessment15 .optionList142{gap:5px}#assessment15 .compareSummary155{padding:6px 0}#assessment15 h2{font-size:18px}#assessment15>p{font-size:13px}}
 body[data-mode14=improve] #studio #mapArea37 .legend span:last-child{display:none}
+/* 1.5.6: signal coverage directly alongside map views. */
+#signal156{border-left:1px solid #cbd4e4;border-radius:5px;color:#012169;white-space:nowrap}#signal156[aria-pressed=true]{background:#012169;color:white}#studio svg [data-change155="minor"] .room-outline{stroke:#84988b;stroke-width:.10}
+@media(max-width:750px){.compare155{flex-wrap:wrap}.compare155 #signal156{flex:1 0 100%;border-left:0;border-top:1px solid #cbd4e4}}

@@ -17,7 +17,7 @@ if(raw?.trim()){
   config=Object.fromEntries(keys.filter(k=>Object.hasOwn(parsed,k)).map(k=>[k,parsed[k]]));
 }else if(process.env.VERCEL==='1')console.warn('FIREBASE_WEB_CONFIG not configured; deploying guest-only.');
 rmSync(dist,{recursive:true,force:true});mkdirSync(dist,{recursive:true});
-const release='1.5.5';
+const release='1.5.6';
 const assets=['index.html','accounts.js','cloud-sdk.js','studio11.js','studio12.js','studio12.css','pdf14.js','trace12.js','optimizer12.worker.js','advisor15.js','auth-action.html','privacy.html','favicon.svg'];
 // One content-addressed build identifier across all local scripts, workers and styles.
 const hash=createHash('sha256');

@@ -1,0 +1,134 @@
+PASS Typical, busy and 25% growth use different active demand
+PASS Upload constraint affects needs met independently of download
+PASS Unknown WAN not treated as zero or confirmed
+PASS No mapped demand is not labeled adequate
+PASS Zero budget cannot recommend a hardware purchase
+PASS WAN-only shortfall does not make district service upgrade the primary plan
+PASS Fully adequate low-use network stays current
+PASS Cross-floor sensitivity worsens or matches same-channel capacity
+PASS Channel planning does not invent channels for unknown radios
+PASS Paid AP alternative respects budget and does not mutate existing network
+PASS Local Wi-Fi improvement is visible under a fixed internet bottleneck
+PASS Diagnostic separates weak coverage, internet limit and unknown service
+PASS Local delivery matches delivery when WAN is unconstrained and sensitivity is bounded
+13 advisor checks passed
+PASS No AP: all wireless clients unserved
+PASS No devices: zero demand
+100 client typical / exam 1.9909972299168972 0.577100646352724
+PASS 100 devices: workload changes airtime
+PASS Two rooms share one AP
+PASS Weak signal: unserved remote room
+PASS Strong signal / heavy demand: overload
+PASS Ethernet bottleneck
+PASS Download and upload independent
+PASS Wired-only demand does not consume airtime
+legacy / modern 1.9909972299168972 0.8019525801952576 1.2 0.12
+PASS Legacy vs modern, same Wi-Fi 6 clients
+PASS Unknown profile and WAN flagged
+PASS Proposal WAN permission enforced and baseline unchanged
+PASS Growth increases offered workload
+PASS Room scenario override
+PASS Known overlapping channels share airtime
+15 tests passed
+PASS Permission gate prevents all purchase recommendations
+PASS Zero budget preserves baseline
+PASS Search compares every eligible first-round model and location
+PASS Search keeps baseline unchanged and respects quantity and budget
+PASS Unavailable jack excluded and known PoE constrains models
+PASS Adequate low-demand Wi-Fi recommends no purchase
+PASS Multi-floor search improves unserved second floor
+PASS No jack and no wireless devices return useful reasons
+PASS Cancellation and trial cap handled
+PASS Hypothetical room locations allow search without documented jacks
+PASS Possible sites avoid existing hardware and known unusable jack positions
+PASS Possible sites cannot bypass permission or spending limits
+PASS Quoted cabling allowance is included in the budget and kept separate from AP price
+PASS Candidate locations can include a hypothetical alternative in a room with a documented port
+14 optimizer tests passed
+PASS AP minimum and remaining budget
+PASS SAT/PSAT minimum both directions
+PASS Unknown upload remains unknown
+PASS Competing traffic and allowance
+PASS No protected capacity when exam exceeds link
+PASS Classroom count respects upload
+PASS 30-device classroom scenarios
+PASS Unknown count is not zero
+PASS Two floors share one WAN budget
+PASS RF does not borrow AP from another floor
+PASS Additional traffic added once, not per floor
+PASS Proposal WAN permission
+PASS Unknown WAN excluded from estimate, flagged
+PASS Zero WAN handled
+14 tests passed
+PASS 900 devices and 300 Mbps gives a 1/3 Mbps theoretical average
+PASS AP exam budget uses independent directions
+PASS SAT and PSAT published minimums
+PASS Unknown input stays unknown, not zero
+PASS Known outside traffic is subtracted once
+PASS Upload bottleneck limits supported activity
+PASS Exam shortfall gives zero supported additional classrooms
+PASS Zero link capacity remains a known zero
+8 quick assessment tests passed
+add 15 [
+  [ 'current', 'current', 0, 0, 20, 5, 1 ],
+  [ 'add', 'maximum', 284, 0.8274266071428571, 20, 5, 0 ]
+]
+limited 15 [
+  [ 'current', 'current', 0, 0, 20, 5, 1 ],
+  [ 'add', 'maximum', 284, 0.8274266071428571, 20, 5, 0 ]
+]
+full 18 [
+  [ 'current', 'current', 0, 0, 20, 5, 1 ],
+  [ 'combined', 'maximum', 284, 0.9945828571428571, 500, 200, 0 ]
+]
+existing [
+  [ 'current', 'current', 0, 0.9382257142857142, 0 ],
+  [ 'add', 'recommended', 142, 0.9832257142857143, 0 ],
+  [ 'add', 'maximum', 142, 1, 0 ]
+]
+PASS scope, budget, maximum, unknown WAN, port restrictions, no-gain and peak-only improvement checks
+PASS Four enclosed rooms and corridor on clean drawing
+PASS Blank image is not invented as room
+PASS Short door gap bridged
+PASS Open unbounded walls are rejected
+4 trace tests passed
+PASS worker search with actual engine and budget
+
+Browser integration
+1440 {'text': [[316], [375]], 'font': '52px', 'width': 650, 'overflow': 0}
+1280 {'text': [[320], [375]], 'font': '48.64px', 'width': 650, 'overflow': 0}
+1024 {'text': [[338], [381]], 'font': '38.912px', 'width': 650, 'overflow': 0}
+390 {'text': [[358], [390]], 'font': '28px', 'width': 326, 'overflow': 0}
+Assessment What can you change?
+Add only
+Limited changes
+Full control
+Keep existing equipment and internet service.
+Set budget (optional)
+Add 4 access points
+
+9 rooms could improve. Coverage improves in 3 rooms. Internet service unchanged.
+
+Peak local needs met
+36%
+→
+72%
+9 improved · 4 new APs
+Compare options
+Keep current network
+No changes · 36% peak local needs met
+$0
+Recommended upgrade
+Add 4 APs · 72% peak local needs met
+$766
+Maximum upgrade
+Add 8 APs · 90% peak local needs met
+$1,334
+
+Internet capacity partly unknown. Installation or service costs unquoted. Approval required.
+
+Mark installed
+Measure connection
+Details
+ap count 4
+PASS approach switch, selection, mobile, no errors
