@@ -20,13 +20,12 @@ The goal is not simply to maximize signal strength, but to help schools determin
 
 The project evolved through three academic drafts and a final release, with multiple intermediate usability and engineering revisions.
 
-| Milestone | Deployment address | Focus |
-| --- | --- | --- |
-| Draft 1 | [Planned address](https://betterinternet-draft1.vercel.app) | Floor-plan builder and initial RF analysis |
-| Draft 2 | [Planned address](https://betterinternet-draft2.vercel.app) | Capacity, infrastructure constraints and usability |
-| Draft 3 | [Planned address](https://betterinternet-draft3.vercel.app) | Equipment catalog, workload modeling and automatic recommendations |
-| Final preview — v1.5.6 | [Final preview](https://betterinternet-final-preview.vercel.app) | Integrated planning, comparison, accounts and reporting |
-| Final production | [Planned address](https://betterinternet.vercel.app) | Intended canonical production address |
+| Milestone | Focus |
+| --- | --- |
+| Draft 1 (https://betterinternet-draft1.vercel.app) | Floor-plan builder and initial RF analysis |
+| Draft 2 (https://betterinternet-draft2.vercel.app) | Capacity, infrastructure constraints and usability |
+| Draft 3 (https://betterinternet-draft3.vercel.app) | Equipment catalog, workload modeling and automatic recommendations |
+| Final production — v1.5.6 (https://betterinternet-final-preview.vercel.app) | Integrated planning, comparison, accounts and reporting |
 
 The final preview address is documented in the final presentation. Earlier draft and canonical production addresses are historical proposed aliases; their exact deployment mappings and current availability have not been independently verified. Intermediate revisions are listed below as development milestones, not necessarily separate public deployments.
 
