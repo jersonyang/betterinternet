@@ -16,6 +16,13 @@ Developed by Jerson Yang for EE 582 at Stevens Institute of Technology, the proj
 
 The goal is not simply to maximize signal strength, but to help schools determine which feasible changes could improve connectivity and support simultaneous users before committing resources.
 
+## Project Presentation
+<!-- Drag and drop your .mp4 file into the GitHub editor to generate this link -->
+https://github.com/user-attachments/assets/136c4cf1-1c71-47f7-962a-972519eb14a7
+
+📄 *[Download the full slide deck as a PDF](https://github.com/user-attachments/files/36873495/BetterInternet_Final_Presentation.pdf)
+
+
 ## Deployments and release history
 
 The project evolved through three academic drafts and a final release, with multiple intermediate usability and engineering revisions.
